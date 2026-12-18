@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-18T11:52:00Z",
+  "subs": {
+    "total": 25716,
+    "gain": 271,
+    "loss": 119
+  },
+  "downloads": {
+    "total": 6250,
+    "delta": 57
+  },
+  "views": {
+    "total": 25620,
+    "delta": 531
+  },
+  "comments": {
+    "total": 81,
+    "delta": 3
+  },
+  "stars": 12,
+  "likes": 6,
+  "projects": [
+    {
+      "name": "Курсоры MechtaFork",
+      "short": "Курсоры",
+      "subs": 421,
+      "gain": 2,
+      "loss": 0
+    },
+    {
+      "name": "IconDeck",
+      "short": "IconDeck",
+      "subs": 743,
+      "gain": 91,
+      "loss": 27
+    },
+    {
+      "name": "Моды Teardown",
+      "short": "Teardown",
+      "subs": 10985,
+      "gain": 113,
+      "loss": 60
+    },
+    {
+      "name": "OpenRoad для ETS2",
+      "short": "ETS2",
+      "subs": 7660,
+      "gain": 28,
+      "loss": 11
+    },
+    {
+      "name": "OpenRoad для ATS",
+      "short": "ATS",
+      "subs": 3771,
+      "gain": 9,
+      "loss": 2
+    },
+    {
+      "name": "OpenTrail для MudRunner",
+      "short": "MudRunner",
+      "subs": 2103,
+      "gain": 28,
+      "loss": 19
+    }
+  ],
+  "noData": [
+    "DeviantArt",
+    "ArtStation",
+    "CodePen"
+  ]
+}
