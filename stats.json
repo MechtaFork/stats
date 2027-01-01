@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-31T12:41:52Z",
+  "updated": "2027-01-01T12:45:03Z",
   "subs": {
-    "total": 28261,
-    "gain": 327,
-    "loss": 144
+    "total": 28465,
+    "gain": 321,
+    "loss": 117
   },
   "downloads": {
-    "total": 8472,
-    "delta": 71
+    "total": 8582,
+    "delta": 110
   },
   "views": {
-    "total": 38427,
-    "delta": 802
+    "total": 39040,
+    "delta": 613
   },
   "comments": {
     "total": 83,
@@ -23,51 +23,51 @@
     {
       "name": "Курсоры MechtaFork",
       "short": "Курсоры",
-      "subs": 573,
-      "gain": 15,
-      "loss": 2
+      "subs": 579,
+      "gain": 6,
+      "loss": 0
     },
     {
       "name": "IconDeck",
       "short": "IconDeck",
-      "subs": 1366,
-      "gain": 27,
-      "loss": 9
+      "subs": 1390,
+      "gain": 39,
+      "loss": 15
     },
     {
       "name": "Обои Desk",
       "short": "Desk",
       "subs": 15,
-      "gain": 1,
+      "gain": 0,
       "loss": 0
     },
     {
       "name": "Моды Teardown",
       "short": "Teardown",
-      "subs": 11791,
-      "gain": 202,
-      "loss": 113
+      "subs": 11899,
+      "gain": 174,
+      "loss": 66
     },
     {
       "name": "OpenRoad для ETS2",
       "short": "ETS2",
-      "subs": 8050,
-      "gain": 39,
-      "loss": 3
+      "subs": 8084,
+      "gain": 48,
+      "loss": 14
     },
     {
       "name": "OpenRoad для ATS",
       "short": "ATS",
-      "subs": 4038,
-      "gain": 17,
-      "loss": 6
+      "subs": 4051,
+      "gain": 22,
+      "loss": 9
     },
     {
       "name": "OpenTrail для MudRunner",
       "short": "MudRunner",
-      "subs": 2402,
-      "gain": 26,
-      "loss": 11
+      "subs": 2421,
+      "gain": 32,
+      "loss": 13
     },
     {
       "name": "Карта de_hum (CS2)",
